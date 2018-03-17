@@ -7,3 +7,5 @@ Opens Decode Command Line.
 Runs a command in Decode where `[command]` is the command(s). 
 ### `decode file [file]`
 Runs the Decode command(s) in a file where `[file]` is the path to the file. 
+## More support needed?
+Go to https://github.com/shiyoungcedrickim/decode/issues/new. 
