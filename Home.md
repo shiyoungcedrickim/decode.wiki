@@ -1,4 +1,3 @@
-# `decode`
 With `decode`, you can program by giving your computer instructions in English. I hope that `decode` will be able to support other languages in the future. `decode` gets better the more you use it, so if you want an amazing programming language, use it!
 ## Contributors
 [Shiyoung Cedric Kim](https://github.com/shiyoungcedrickim)
